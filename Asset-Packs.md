@@ -1,5 +1,5 @@
 Asset Packs are used to load content into the engine.
-This includes everything from mobs adding items and mobs, to texture swaps, to entire games.
+This includes everything from adding items and mobs, to texture swaps, to entire games.
 
 They follow a fairly simple structure:
 ```
