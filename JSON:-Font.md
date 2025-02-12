@@ -44,7 +44,7 @@
 }
 ```
 
-Fileds:
+Fields:
 - `textureSheetName`: ID of the texture to used for the font. Glyphs are arranged in a horizontal line according to `glyphOrder`, with a width of `glyphSize`+`glyphGap` for each glyph.
 - `glyphOrder`: The order of characters in the font sheet. If you need to support more or less characters for your font, add them here. Remember to escape characters that need it like `\` and `"`
 - `glyphGap`: The size of space between letters in the sheet.
