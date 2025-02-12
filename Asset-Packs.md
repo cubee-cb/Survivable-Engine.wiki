@@ -62,7 +62,7 @@ Currently only `nameSpace` is used.
     "testgame"
   ],
 
-  "hud": "@dimension.testmap",
+  "hudLayout": "@ui.hud",
   
   "startingDimension": "@dimension.testmap",
 
