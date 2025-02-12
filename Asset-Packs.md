@@ -61,22 +61,27 @@ Currently only `nameSpace` is used.
   "tags": [
     "testgame"
   ],
-  
-  "startingDimension": "*.dimension.testmap",
 
-  "startingPlayer": "*.character.test",
+  "hud": "@dimension.testmap",
+  
+  "startingDimension": "@dimension.testmap",
+
+  "startingPlayer": "@character.test",
 
   "startingInventory": [
-    "*.item.mountain_sign"
+    "@item.mountain_sign"
   ],
 
   "startingMobs": [
-    "*.mob.chaser"
+    "@mob.chaser"
   ]
 }
 ```
 A lot of the fields are temporary and only implemented for testing at the moment. (e.g. `startingMobs`, which spawns the listed mobs at `(0, 0)`)
 
-### Special ID characters (`*`)
+### Special ID characters (`*`, `@`)
 
-You may have noticed the wildcards `*`. These are replaced with the `nameSpace` provided by the assetPack's `pack.json`, so that in the event you need to change your mod's namespace, you can do so without having to go through and update all of your `json` files. It may be replaced with a different symbol in the future, as I'd like to keep `*` for its proper wildcard meaning (`*.item.wood` == `item.wood` from ANY pack), but for now it uses the `*` for lack of a better idea at this time.
+You may have noticed the `@` symbols in the `game.json`. These are replaced with the assetPack's `nameSpace`, provided by its `pack.json`.
+In the event you need to change your mod's namespace, using `@item.dirt` instead of `dirtmod.item.dirt` means you can do so without having to go through and update all of your `json` and `lua` files.
+
+In addition, you can use `*.item.glue_stick` to use the item `glue_stick` from ANY loaded mod, though if multiple exist the item chosen may change since it only uses the first found match at the moment. For example, if you have an item using texture `*.item.stick`, then `industry.item.stick` and `campfire_food.item.stick` *should* both be valid, but whichever ID is found first will be the one used for the item.
