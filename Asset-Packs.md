@@ -45,6 +45,10 @@ spr, sfx, music, lua, json
   "nameSpace": "test_mod",
   "revision": 1,
 
+  "authors": [
+    "author1"
+  ],
+
   "tags": [
     "tag1"
   ]
@@ -55,6 +59,9 @@ Currently only `nameSpace` is used.
 ### game.json
 
 `game.json` is only required when creating game-type asset packs, and provides some more information about the game itself.
+
+Only one game can be loaded at a time. The engine will load the first one it finds and ignore any others included in later packs. The content from these other game packs will still be loaded, however, so you could for example add all of Everlost Isle's content to a completely unrelated game given there have been no breaking changes to the engine, and vice versa.
+
 ```
 {
   // properties
@@ -63,6 +70,7 @@ Currently only `nameSpace` is used.
   ],
 
   "hudLayout": "@ui.hud",
+  "inventoryLayout": "@ui.inventory",
   
   "startingDimension": "@dimension.testmap",
 
