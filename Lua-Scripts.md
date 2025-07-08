@@ -18,7 +18,7 @@ Methods exposed to `Mob`.
 Movement:
 - `MoveToward(float x, float y, float speed)`: Move toward the target coordinates. Returns a bool of `true` if the full distance was travelled, `false` otherwise.
 - `Move(float x, float y, float speed)`: Move by `normalisedVector(x, y) * speed`. Returns a bool of `true` if the full distance was travelled, `false` otherwise.
-  - e.g. `Move(1, 0, 2)` will move to the right with speed 2, `Move(1, 1, 10)` will move down-left with speed 10.
+  - e.g. `Move(1, 0, 2)` will move to the right with speed 2, `Move(-1, 1, 10)` will move down-left with speed 10.
 - `DistanceTo(float x, float y)`: Returns a float of the distance from this entity to the target coordinates.
 - `SnapPosition(float x, float y)`: Sets this mob to the specified coordinates. Returns a bool indicating success.
 
