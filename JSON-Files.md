@@ -111,7 +111,7 @@ As you can probably tell by which I wanna remove, I made a hard pivot to Lua scr
 Only issue I can see is that Lua is just kinda hard to debug when run through MoonSharp, and a loss in performance with the interpreter's overhead.
 
 
-### Template
+# Template
 
 AAAABBBBOOOOUUUUTTTT. 
 
