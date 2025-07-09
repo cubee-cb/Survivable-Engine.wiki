@@ -61,20 +61,27 @@ Example: Everscript Small (Angular)
 Contains information for creating entities, such as the player and mobs.
 
 Fields:
-- `texture`: ID of the texture sheet to use for this mob.
+- `texture`: ID of the texture sheet to use for this entity.
 - `shadow`: ID of the texture to use as a shadow.
-- `tags`: A list of strings to categorise the mob, such as `"enemy"` or `"flammable"` for example.
-- `sounds`: ! Likely unnecessary holdover from early Warehouse. List of sound files to load.
+- `tags`: A list of strings to categorise the entity, such as `"enemy"` or `"flammable"` for example.
 - `hitbox`: The width and height of this mob's collision box. idk where the 3rd vertical axis is controlled off the top of my head.
 - `rotationType`: Style of rotation the mob's sprites support. One of `None`, `TwoWay`, `Cardinal`, `Diagonal`, `EightWay`.
 - `spriteDimensions`: Size of each sprite on the spritesheet, and how many pixels from the bottom the sprite's feet/centre is visually.
-- `animationLayout`: Unused. Maybe will be removed. Was for setting up animations. `maybe i'll just let people set the sprite directly from lua...`
 - `maxHealth`: Maximum health this mob can have.
-- `regenerationPerSecond`: How much health this mob regenerates every second. `idk if this works. maybe will be removed in favour of lua`
 - `invulnerabilitySeconds`: How many seconds this mob is invulnerable for by default after taking damage, etc.
 - `affectedByGravity`: Whether this mob falls when in the air.
-- `movementSpeedWalk` and `movementSpeedRun`: Unused. `probably will be removed in favour of letting people hardcode it in lua like they will anyway even though variables exist there too.`
 - `inventorySize`: Size of this mob's inventory.
+
+Fields maybe to remove:
+- `sounds`: Likely unnecessary holdover from early Warehouse. List of sound files to load.
+- `animationLayout`: Unused. Maybe will be removed. Was for setting up animations. `maybe i'll just let people set the sprite frame directly from lua...`
+- `regenerationPerSecond`: How much health this mob regenerates every second. `idk if this works. maybe will be removed in favour of lua`
+- `movementSpeedWalk` and `movementSpeedRun`: Unused. `maybe will be removed in favour of lua? actually... a great idea just occurred!`
+
+Fields maybe to add:
+- `luaVariables`: A dictionary of user-specified variables that can be accessed by the entity's Lua script.
+  - Use this to specify parameters like movement speed for entities that share the same Lua script and would otherwise behave identically.
+  - Now to determine how to handle omitted values... maybe just an error message.
 
 Example: Chaser Ghost
 ```
