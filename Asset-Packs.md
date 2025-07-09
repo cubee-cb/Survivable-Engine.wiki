@@ -87,9 +87,12 @@ Only one game can be loaded at a time. The engine will load the first one it fin
 ```
 A lot of the fields are temporary and only implemented for testing at the moment. (e.g. `startingMobs`, which spawns the listed mobs at `(0, 0)`)
 
+Some other things that maybe should be here:
+- Setting the game's tickrate.
+
 ### Special ID characters (`*`, `@`)
 
 You may have noticed the `@` symbols in the `game.json`. These are replaced with the assetPack's `nameSpace`, provided by its `pack.json`.
 In the event you need to change your mod's namespace, using `@item.dirt` instead of `dirtmod.item.dirt` means you can do so without having to go through and update all of your `json` and `lua` files.
 
-In addition, you can use `*.item.glue_stick` to use the item `glue_stick` from ANY loaded mod, though if multiple exist the item chosen may change since it only uses the first found match at the moment. For example, if you have an item using texture `*.item.stick`, then `industry.item.stick` and `campfire_food.item.stick` *should* both be valid, but whichever ID is found first will be the one used for the item.
+In addition, you can use `*.item.glue_stick` to use the item `glue_stick` from ANY loaded mod, though if multiple exist the item chosen may change unexpectedly since it only uses the first found match at the moment. For example, if you have an item using texture `*.item.stick`, then `industry.item.stick` and `campfire_food.item.stick` *should* both be valid, but whichever ID is found first will be the one used for the item.
