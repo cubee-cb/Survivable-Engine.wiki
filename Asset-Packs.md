@@ -89,6 +89,7 @@ A lot of the fields are temporary and only implemented for testing at the moment
 
 Some other things that maybe should be here:
 - Setting the game's tickrate.
+- Save data name. (like save things under `everlost-isle` instead of the engine default folder so as not to conflict with other game packs' save files)
 
 ### Special ID characters (`*`, `@`)
 
