@@ -56,7 +56,7 @@ Example: Everscript Small (Angular)
 }
 ```
 
-### Entity and subsidiaries
+# Entity and subsidiaries
 
 Contains information for creating entities, such as the player and mobs.
 
